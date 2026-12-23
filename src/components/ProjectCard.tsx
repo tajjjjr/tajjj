@@ -34,7 +34,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
 
   return (
     <div 
-      className={`group relative bg-[#111] border border-white/5 rounded-3xl overflow-hidden hover:border-white/20 transition-all duration-500 flex flex-col ${className}`}
+      className={`group relative bg-[#111] border border-white/5 rounded-2xl overflow-hidden hover:border-white/20 transition-all duration-500 flex flex-col ${className}`}
     >
       {/* Abstract Visual Header */}
       <div
